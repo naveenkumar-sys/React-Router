@@ -8,6 +8,8 @@ import ProductDetails from "./Pages/productDetails";
 import PageNotFound from "./Pages/PageNotFound";
 import Help from "./Pages/Help";
 import ReachMe from "./Pages/ReachMe";
+import Login from "./Pages/Login";
+import Register from "./Pages/Register";
 
 const App = () => {
   return (
@@ -20,6 +22,8 @@ const App = () => {
           {/* normal routing  */}
           <Route path="/" element={<Home />} />
           <Route path="/products" element={<ProductsList />} />
+          <Route path="/login" element={<Login/>} />
+          <Route path="/register" element={<Register/>}/>
           {/* dynamic Routing  */}
           <Route path="product/:id" element={<ProductDetails />} />
           {/* No Match Routing  */}
